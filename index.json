@@ -1,0 +1,202 @@
+{
+  "repository": "Civic-Perks/civic-perks-transit-data",
+  "fetched_at": "2026-12-15T17:51:44.433Z",
+  "sources": {
+    "apiaberta": "https://apiaberta.pt/docs/endpoints#gtfs",
+    "connector": "https://github.com/apiaberta/connector-gtfs"
+  },
+  "feeds": [
+    {
+      "feed_id": "carris-metropolitana",
+      "name": "Carris Metropolitana",
+      "region": "lisboa",
+      "license": "see operator",
+      "attribution": "Carris Metropolitana / TML",
+      "source_url": "https://api.carrismetropolitana.pt/v2/gtfs",
+      "source_title": "Carris Metropolitana",
+      "page_url": "https://api.carrismetropolitana.pt/gtfs",
+      "file": "feeds/carris-metropolitana.zip",
+      "bytes": 62450544,
+      "sha256": "3399ddabdb37e4db3057aaace5fea41b15227ec1a43629a787664873c22bf565",
+      "fetched_at": "2026-12-15T17:51:44.433Z",
+      "apiaberta": {
+        "feed_id": "carris-metropolitana",
+        "name": "Carris Metropolitana",
+        "region": "lisboa",
+        "license": "see operator",
+        "attribution": "Carris Metropolitana / TML",
+        "valid_from": "2026-12-02",
+        "valid_to": "2027-06-30",
+        "expired": false,
+        "last_checked": "2026-12-15T04:00:01.194Z",
+        "last_changed": "2026-11-03T03:30:01.123Z",
+        "counts": {
+          "stops": 12797,
+          "routes": 946,
+          "trips": 25887,
+          "stop_times_window": 745368
+        }
+      }
+    },
+    {
+      "feed_id": "metro-lisboa",
+      "name": "Metropolitano de Lisboa",
+      "region": "lisboa",
+      "license": "CC-BY",
+      "attribution": "Metropolitano de Lisboa",
+      "source_url": "https://metrolisboa.pt/google_transit/googleTransit.zip",
+      "source_title": "Metropolitano de Lisboa",
+      "page_url": "https://www.metrolisboa.pt/dados-abertos",
+      "file": "feeds/metro-lisboa.zip",
+      "bytes": 659817,
+      "sha256": "b96350e2f8a9445e31d26ebbd740d3d4ee99141035647fcd52b5a7d43c47f830",
+      "fetched_at": "2026-12-15T17:51:44.433Z",
+      "apiaberta": {
+        "feed_id": "metro-lisboa",
+        "name": "Metropolitano de Lisboa",
+        "region": "lisboa",
+        "license": "CC-BY",
+        "attribution": "Metropolitano de Lisboa",
+        "valid_from": "2026-06-20",
+        "valid_to": "2026-12-31",
+        "expired": false,
+        "last_checked": "2026-12-15T04:00:04.519Z",
+        "last_changed": "2026-10-27T16:48:08.299Z",
+        "counts": {
+          "stops": 74,
+          "routes": 4,
+          "trips": 1443,
+          "stop_times_window": 19794
+        }
+      }
+    },
+    {
+      "feed_id": "cp",
+      "name": "CP — Comboios de Portugal",
+      "region": "nacional",
+      "license": "NAP-PT",
+      "attribution": "CP — Comboios de Portugal",
+      "source_url": "https://publico.cp.pt/gtfs/gtfs.zip",
+      "source_title": "CP — Comboios de Portugal",
+      "page_url": "https://www.cp.pt/",
+      "file": "feeds/cp.zip",
+      "bytes": 339515,
+      "sha256": "b01c7896758cb88fe94e8e2a3ec3592f9036e44a2268dc62db3294b61635c0cc",
+      "fetched_at": "2026-12-15T17:51:44.433Z",
+      "apiaberta": {
+        "feed_id": "cp",
+        "name": "CP — Comboios de Portugal",
+        "region": "nacional",
+        "license": "NAP-PT",
+        "attribution": "CP — Comboios de Portugal",
+        "valid_from": "2026-11-15",
+        "valid_to": "2027-12-11",
+        "expired": false,
+        "last_checked": "2026-12-15T04:00:04.955Z",
+        "last_changed": "2026-12-15T04:00:04.955Z",
+        "counts": {
+          "stops": 457,
+          "routes": 188,
+          "trips": 1365,
+          "stop_times_window": 43836
+        }
+      }
+    },
+    {
+      "feed_id": "fertagus",
+      "name": "Fertagus",
+      "region": "lisboa",
+      "license": "see operator",
+      "attribution": "Fertagus",
+      "source_url": "https://www.fertagus.pt/GTFSTMLzip/Fertagus_GTFS.zip",
+      "source_title": "Fertagus",
+      "page_url": "https://www.fertagus.pt/",
+      "file": "feeds/fertagus.zip",
+      "bytes": 87670,
+      "sha256": "3e82db7a4e04c2fb988bcf02650d695dd16d2e89c5a4a9f7b0a9b6768cb74102",
+      "fetched_at": "2026-12-15T17:51:44.433Z",
+      "apiaberta": {
+        "feed_id": "fertagus",
+        "name": "Fertagus",
+        "region": "lisboa",
+        "license": "see operator",
+        "attribution": "Fertagus",
+        "valid_from": "2026-09-14",
+        "valid_to": "2027-03-14",
+        "expired": false,
+        "last_checked": "2026-12-15T04:00:09.721Z",
+        "last_changed": "2026-10-27T16:48:23.391Z",
+        "counts": {
+          "stops": 14,
+          "routes": 3,
+          "trips": 156,
+          "stop_times_window": 1929
+        }
+      }
+    },
+    {
+      "feed_id": "metro-porto",
+      "name": "Metro do Porto",
+      "region": "porto",
+      "license": "see operator",
+      "attribution": "Metro do Porto",
+      "source_url": "https://dadosabertos.cm-porto.pt/dataset/713a680c-9e19-11f1-84ed-6abdb6d5cf34/resource/ed724df6-2dda-467c-a6d5-cb027426d82c/download/horarios_gtfs_mdp_07_09_2026.zip",
+      "source_title": "GTFS Metro do Porto 07-09-2026",
+      "page_url": "https://dadosabertos.cm-porto.pt/dataset/horarios-paragens-e-rotas-metro-porto",
+      "file": "feeds/metro-porto.zip",
+      "bytes": 332920,
+      "sha256": "38eef4e6e3b93b36cc92e8ffede8844845dac792721dc7a48d666b89f7b56010",
+      "fetched_at": "2026-12-15T17:51:44.433Z",
+      "apiaberta": {
+        "feed_id": "metro-porto",
+        "name": "Metro do Porto",
+        "region": "porto",
+        "license": "see operator",
+        "attribution": "Metro do Porto",
+        "valid_from": "2026-09-07",
+        "valid_to": "2026-10-25",
+        "expired": true,
+        "last_checked": "2026-12-15T04:00:09.940Z",
+        "last_changed": "2026-10-27T16:48:24.172Z",
+        "counts": {
+          "stops": 85,
+          "routes": 7,
+          "trips": 0,
+          "stop_times_window": 0
+        }
+      }
+    },
+    {
+      "feed_id": "stcp",
+      "name": "STCP",
+      "region": "porto",
+      "license": "cc-zero",
+      "attribution": "STCP",
+      "source_url": "https://dadosabertos.cm-porto.pt/dataset/71490e40-9e19-11f1-84ed-6abdb6d5cf34/resource/94ad1662-e033-4ccf-b63c-8806f124c3dc/download/gtfs_feed.zip",
+      "source_title": "GTFS STCP 16-11-2026 Mais Recente",
+      "page_url": "https://dadosabertos.cm-porto.pt/dataset/horarios-paragens-e-rotas-stcp",
+      "file": "feeds/stcp.zip",
+      "bytes": 9379064,
+      "sha256": "6aa1fd6c89fd2fab5de23b7e8da58051752388113a71e0b7655f92de8a565830",
+      "fetched_at": "2026-12-15T17:51:44.433Z",
+      "apiaberta": {
+        "feed_id": "stcp",
+        "name": "STCP",
+        "region": "porto",
+        "license": "cc-zero",
+        "attribution": "STCP",
+        "valid_from": "2026-10-26",
+        "valid_to": "2026-11-26",
+        "expired": true,
+        "last_checked": "2026-12-15T04:00:10.783Z",
+        "last_changed": "2026-10-27T16:48:25.326Z",
+        "counts": {
+          "stops": 2548,
+          "routes": 71,
+          "trips": 0,
+          "stop_times_window": 0
+        }
+      }
+    }
+  ]
+}

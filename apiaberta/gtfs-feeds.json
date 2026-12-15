@@ -1,0 +1,113 @@
+{
+  "count": 6,
+  "data": [
+    {
+      "feed_id": "carris-metropolitana",
+      "name": "Carris Metropolitana",
+      "region": "lisboa",
+      "license": "see operator",
+      "attribution": "Carris Metropolitana / TML",
+      "valid_from": "2026-12-02",
+      "valid_to": "2027-06-30",
+      "expired": false,
+      "last_checked": "2026-12-15T04:00:01.194Z",
+      "last_changed": "2026-11-03T03:30:01.123Z",
+      "counts": {
+        "stops": 12797,
+        "routes": 946,
+        "trips": 25887,
+        "stop_times_window": 745368
+      }
+    },
+    {
+      "feed_id": "metro-lisboa",
+      "name": "Metropolitano de Lisboa",
+      "region": "lisboa",
+      "license": "CC-BY",
+      "attribution": "Metropolitano de Lisboa",
+      "valid_from": "2026-06-20",
+      "valid_to": "2026-12-31",
+      "expired": false,
+      "last_checked": "2026-12-15T04:00:04.519Z",
+      "last_changed": "2026-10-27T16:48:08.299Z",
+      "counts": {
+        "stops": 74,
+        "routes": 4,
+        "trips": 1443,
+        "stop_times_window": 19794
+      }
+    },
+    {
+      "feed_id": "cp",
+      "name": "CP — Comboios de Portugal",
+      "region": "nacional",
+      "license": "NAP-PT",
+      "attribution": "CP — Comboios de Portugal",
+      "valid_from": "2026-11-15",
+      "valid_to": "2027-12-11",
+      "expired": false,
+      "last_checked": "2026-12-15T04:00:04.955Z",
+      "last_changed": "2026-12-15T04:00:04.955Z",
+      "counts": {
+        "stops": 457,
+        "routes": 188,
+        "trips": 1365,
+        "stop_times_window": 43836
+      }
+    },
+    {
+      "feed_id": "fertagus",
+      "name": "Fertagus",
+      "region": "lisboa",
+      "license": "see operator",
+      "attribution": "Fertagus",
+      "valid_from": "2026-09-14",
+      "valid_to": "2027-03-14",
+      "expired": false,
+      "last_checked": "2026-12-15T04:00:09.721Z",
+      "last_changed": "2026-10-27T16:48:23.391Z",
+      "counts": {
+        "stops": 14,
+        "routes": 3,
+        "trips": 156,
+        "stop_times_window": 1929
+      }
+    },
+    {
+      "feed_id": "metro-porto",
+      "name": "Metro do Porto",
+      "region": "porto",
+      "license": "see operator",
+      "attribution": "Metro do Porto",
+      "valid_from": "2026-09-07",
+      "valid_to": "2026-10-25",
+      "expired": true,
+      "last_checked": "2026-12-15T04:00:09.940Z",
+      "last_changed": "2026-10-27T16:48:24.172Z",
+      "counts": {
+        "stops": 85,
+        "routes": 7,
+        "trips": 0,
+        "stop_times_window": 0
+      }
+    },
+    {
+      "feed_id": "stcp",
+      "name": "STCP",
+      "region": "porto",
+      "license": "cc-zero",
+      "attribution": "STCP",
+      "valid_from": "2026-10-26",
+      "valid_to": "2026-11-26",
+      "expired": true,
+      "last_checked": "2026-12-15T04:00:10.783Z",
+      "last_changed": "2026-10-27T16:48:25.326Z",
+      "counts": {
+        "stops": 2548,
+        "routes": 71,
+        "trips": 0,
+        "stop_times_window": 0
+      }
+    }
+  ]
+}
